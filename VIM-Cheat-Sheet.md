@@ -55,6 +55,15 @@ D - Delete to the end of current line (But also copy it - 'Cut').
 - number + G -> Skip to that line number.
 - number + j -> Go number lines below the cursor location. Similarly number + another command.
 - d + number -> deletes the number of lines from the current position of the cursor.
+- d + gg -> delete everything above the current cursor line.
 
- 
+ **Searching and Replacing**
+- / -> Search some text in forward direction.(Special Character would require escaping with \).
+- ? -> Search some text in the reverse direction.
+- n -> next instance of the searched text.
+- N -> previous instance of the searched text.
+- :beg,ends/query/replace/flags -> Search and Replace syntax.
+- :1,10s/carrot/bacon/ -> Go thru line 1 to 10 find every first occurrence of "carrot" in a line and replace it with bacon.
+- :1,10s/carrot/bacon/g -> Go thru line 1 to 10 find every occurrence of "carrot" in a line and replace it with bacon.
+- :%s/carrot/bacon/g -> Go thru entire document and find every occurrence of "carrot" in a line and replace it with bacon.
  
