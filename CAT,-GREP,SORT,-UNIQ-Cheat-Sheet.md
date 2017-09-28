@@ -1,4 +1,4 @@
-### cat - Concatenate and print the content of files.
+### CAT - Concatenate and print the content of files.
 
 - cat fileName -> Display the content of the file.
 - cat *.txt -> display content of all txt files.
@@ -9,7 +9,7 @@
 - cat fileName|more -> file having large number of content that won’t fit in output terminal and screen scrolls up very fast, we can use parameters more.
 - cat -e fileName -> -e option that ‘$‘ is shows at the end of line
 
-### grep - Globally Search a Regular Expression and Print
+### GREP - Globally Search a Regular Expression and Print
 
 - grep "expression" fileName ->  returns all the lines that contain a string matching the expression in the file "file".
 -  grep ab * -> find ab in all files in the current directory.
@@ -32,4 +32,6 @@
 - sort numbers.txt -> would be sorted in alphabetical order.
 - sort -n numbers.txt -> would be sorted in numerical order.
  
+### UNIQ
+
  
