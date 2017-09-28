@@ -21,3 +21,15 @@
 - grep  -R "expression" * - > Recursively look into the sub directories.
 - grep  -v "expression" * - > invert-match - Selected lines are those not matching any of the specified patterns.
 - grep  -c "expression" fileName -> Only a count of selected lines is written to standard output.
+
+### SORT
+- sort filename -> sorts the content of the file(line by line) and prints it on stdout.
+- sort -r filename -> sorts the content of the file(line by line) in reverse order and prints it on stdout.
+- ls -l|sort -nk5 -> sort the file listing by the size. (n - number, k - is key and 5 - is the column number).
+- sort -u fileName -> sort the file but show only the distinct. 
+- sort fileName1 fileName2 -> combined two file and then sort the result and print it.
+- sort -f fileName -> sort but ignore cases.
+- sort numbers.txt -> would be sorted in alphabetical order.
+- sort -n numbers.txt -> would be sorted in numerical order.
+ 
+ 
