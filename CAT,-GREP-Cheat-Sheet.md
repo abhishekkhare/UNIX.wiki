@@ -14,3 +14,10 @@
 - grep "expression" fileName ->  returns all the lines that contain a string matching the expression in the file "file".
 -  grep ab * -> find ab in all files in the current directory.
 - grep -i "expression" fileName ->  returns all the lines that contain a string matching the expression(**Case Insensitive**) in the file "file".
+- grep -w "expression" * -> full word search
+- grep -A <N> "expression" * -> Show N lines after the match
+- grep -B <N> "expression" * -> Show N lines before the match
+- grep -C <N> "expression" * -> Show N lines around the match
+- grep  -R "expression" * - > Recursively look into the sub directories.
+- grep  -v "expression" * - > invert-match - Selected lines are those not matching any of the specified patterns.
+- grep  -c "expression" fileName -> Only a count of selected lines is written to standard output.
